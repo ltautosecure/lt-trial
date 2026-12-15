@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Price list</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Price list</h1>
+    <p id="updated" class="muted"></p>
+    <label for="search" class="visually-hidden">Search items</label>
+    <input id="search" type="search" placeholder="Search items" autocomplete="off">
+  </header>
+  <main>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="price-list"></div>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

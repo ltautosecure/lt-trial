@@ -1,0 +1,21 @@
+{
+  "currency": "MYR",
+  "locale": "en-MY",
+  "updated": "2026-12-15",
+  "categories": [
+    {
+      "name": "Placeholder category A",
+      "items": [
+        { "name": "Sample item 1", "description": "Replace with a real product or service.", "price": 150 },
+        { "name": "Sample item 2", "description": "Replace with a real product or service.", "price": 320.5 }
+      ]
+    },
+    {
+      "name": "Placeholder category B",
+      "items": [
+        { "name": "Sample item 3", "description": "Replace with a real product or service.", "price": 89.9 },
+        { "name": "Sample item 4", "description": "Price on request.", "price": null }
+      ]
+    }
+  ]
+}
