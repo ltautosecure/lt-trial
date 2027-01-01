@@ -1,0 +1,11 @@
+{
+  "name": "lt-trial",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Price list web page",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  }
+}
